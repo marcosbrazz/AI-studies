@@ -1,0 +1,14 @@
+{
+  "id": "marcosbrazz/marcos-braz-t3",
+  "title": "Marcos Braz T3 III_IV - Redes Neurais",
+  "code_file": "marcos_braz_T3_III_IV.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

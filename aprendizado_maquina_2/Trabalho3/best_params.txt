@@ -1,0 +1,13 @@
+sigmoid
+
+{'latent_dim': 4, 'learning_rate': 0.0005, 'beta': 1.0, 'hidden_layers': (128, 64, 32, 16, 8, 4), 'val_loss': 0.963830292224884}
+{'latent_dim': 4, 'learning_rate': 0.0005, 'beta': 0.5, 'hidden_layers': (128, 64, 32, 16, 8, 4), 'val_loss': 0.9668154120445251}
+{'latent_dim': 2, 'learning_rate': 0.001, 'beta': 0.5, 'hidden_layers': (128, 64, 32, 16, 8, 4), 'val_loss': 0.9668160676956177}
+{'latent_dim': 4, 'learning_rate': 0.0005, 'beta': 0.5, 'hidden_layers': (256, 128, 64, 32, 16, 8), 'val_loss': 0.9668218493461609}
+{'latent_dim': 4, 'learning_rate': 0.001, 'beta': 0.1, 'hidden_layers': (64, 64, 32, 32, 16), 'val_loss': 0.9674541354179382}
+
+
+relu: 0.9792
+gelu: 0.9786
+leaky_relu: 0.9755
+

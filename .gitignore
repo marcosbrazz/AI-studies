@@ -1,0 +1,15 @@
+# Model / archive files
+*.pyc
+*.pkl
+*.html
+*.csv
+
+# Virtual environments
+.venv/
+.venv-*/
+
+# Editor / tool folders
+.vscode/
+.kaggle/
+.bob/
+.DS_Store

@@ -1,0 +1,24 @@
+
+Historico de preços APPLE
+https://finance.yahoo.com/quote/AAPL/history/?period1=1421539200&period2=1792332734
+
+import yfinance as yf
+
+df = yf.download(
+    "AAPL",
+    start="2010-01-01",
+    end="2026-01-01",
+    auto_adjust=True
+)
+
+print(df.head())
+
+
+CLIMA
+
+https://open-meteo.com/en/docs/historical-weather-api?latitude=-23.5475&longitude=-46.6361
+
+
+trabalho 1
+multivariado na entrada
+1 variavel de saida

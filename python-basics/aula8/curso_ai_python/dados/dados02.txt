@@ -1,0 +1,3 @@
+parametro_00 = 1
+parametro_01 = 2
+parametro_03 = 3

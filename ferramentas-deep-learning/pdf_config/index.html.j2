@@ -1,0 +1,29 @@
+{%- extends 'lab/index.html.j2' -%}
+
+{% block extra_css %}
+<style>
+  .jp-Notebook, .jp-Cell, .jp-Cell-inputWrapper, .jp-Cell-outputWrapper,
+  .jp-InputArea, .jp-OutputArea, .jp-RenderedText, .jp-RenderedHTMLCommon {
+    max-width: 100% !important;
+    box-sizing: border-box;
+  }
+  pre, code, .jp-RenderedText pre, .jp-OutputArea-output pre,
+  .highlight pre, .cm-editor, .cm-line {
+    white-space: pre-wrap !important;
+    word-break: break-word !important;
+    overflow-wrap: anywhere !important;
+    overflow: visible !important;
+  }
+  .jp-RenderedHTMLCommon table, .dataframe {
+    display: block;
+    max-width: 100%;
+    overflow: visible;
+    table-layout: auto;
+    word-break: break-word;
+  }
+  img, svg, canvas { max-width: 100% !important; height: auto !important; }
+  .jp-RenderedHTMLCommon, .jp-RenderedMarkdown p {
+    overflow-wrap: anywhere;
+  }
+</style>
+{% endblock extra_css %}

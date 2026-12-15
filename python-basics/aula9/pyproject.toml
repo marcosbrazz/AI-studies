@@ -1,0 +1,24 @@
+[tool.mypy]
+# The 'strict' flag is a shortcut that enables about 15 different flags
+strict = true
+
+# --- Additional 'Paranoid Mode' Flags ---
+
+# Forces you to annotate EVERY function, even if it has no arguments
+disallow_untyped_defs = true
+
+# Prevents you from calling a function that doesn't have type hints
+disallow_untyped_calls = true
+
+# Error if you use a variable that was implicitly allowed to be 'Any'
+disallow_any_generics = true
+
+# Warns if you have an '# type: ignore' comment that is no longer needed
+warn_unused_ignores = true
+
+# Warns if a function is missing a 'return' statement in any code path
+warn_no_return = true
+
+# Stops mypy from following imports to libraries that aren't typed
+# (Forces you to handle the 'Any' boundaries explicitly)
+disallow_subclassing_any = true

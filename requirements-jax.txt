@@ -1,0 +1,47 @@
+# Dependencias para rodar marcos_braz_trabalho1.ipynb com Keras 3 + backend JAX
+# na GPU do Mac (Apple Silicon, via plugin Metal).
+#
+# Instalacao (Python 3.11, macOS arm64):
+#   python3.11 -m venv .venv-jax && source .venv-jax/bin/activate
+#   pip install -r requirements-jax.txt
+#
+# ATENCAO - JAX/Metal:
+# jax-metal 0.1.1 e a ultima versao do plugin e so aceita bytecode StableHLO
+# antigo. Com jax/jaxlib >= 0.5 o plugin falha com
+# "unknown attribute code: 22 ... bytecode version 6".
+# Por isso jax e jaxlib ficam fixados em 0.4.35 (versao testada com o plugin).
+# Para usar jax/jaxlib atuais, remova jax-metal e rode na CPU (JAX_PLATFORMS=cpu).
+#
+# Limitacao do Metal: o inicializador padrao das camadas LSTM (orthogonal) usa
+# decomposicao QR, que o jax-metal nao suporta. Nas camadas LSTM do notebook use
+# recurrent_initializer="glorot_uniform" (ou outro que nao seja orthogonal).
+
+# --- Backend JAX com GPU Metal (versoes devem ficar juntas) ---
+jax==0.4.35
+jaxlib==0.4.35
+jax-metal==0.1.1
+ml_dtypes>=0.5.1
+opt_einsum
+
+# --- Keras ---
+keras>=3.8,<4
+h5py
+# O notebook importa RootMeanSquaredError/EarlyStopping/ReduceLROnPlateau de tensorflow.keras
+tensorflow>=2.18
+
+# --- Dados e analise ---
+numpy>=1.26,<2.3
+pandas
+requests
+scipy
+statsmodels
+scikit-learn
+
+# --- Graficos e progresso ---
+matplotlib
+tqdm
+
+# --- Jupyter ---
+ipython
+ipykernel
+jupyterlab
